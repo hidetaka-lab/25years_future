@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>25歳の経済サバイバルガイド 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root,[data-theme="light"]{
+  --color-bg:#f5f4f0;
+  --color-surface:#faf9f6;
+  --color-surface-2:#ffffff;
+  --color-surface-offset:#edeae5;
+  --color-border:#d8d4cc;
+  --color-divider:#e2dfd9;
+  --color-text:#1e1c18;
+  --color-text-muted:#6b6860;
+  --color-text-faint:#a8a6a0;
+  --color-text-inverse:#f8f7f3;
+  --color-primary:#01696f;
+  --color-primary-hover:#0c4e54;
+  --color-primary-hl:#cddcda;
+  --color-accent:#b84c1a;
+  --color-accent-hl:#f0dbd2;
+  --color-gold:#c89300;
+  --color-gold-hl:#ede0b8;
+  --color-success:#3a7020;
+  --color-success-hl:#d1dfc9;
+  --color-blue:#1a5a94;
+  --color-blue-hl:#ccdaea;
+  --color-purple:#6a35b0;
+  --color-purple-hl:#dcd0f0;
+  --shadow-sm:0 1px 3px rgba(30,28,24,.07);
+  --shadow-md:0 4px 14px rgba(30,28,24,.09);
+  --shadow-lg:0 12px 36px rgba(30,28,24,.12);
+  --radius-sm:4px;--radius-md:8px;--radius-lg:12px;--radius-xl:16px;--radius-full:9999px;
+  --space-1:.25rem;--space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-5:1.25rem;
+  --space-6:1.5rem;--space-8:2rem;--space-10:2.5rem;--space-12:3rem;--space-16:4rem;
+  --font-display:"Noto Serif JP",Georgia,serif;
+  --font-body:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;
+  --text-xs:clamp(.75rem,.7rem + .25vw,.875rem);
+  --text-sm:clamp(.875rem,.8rem + .35vw,1rem);
+  --text-base:clamp(1rem,.95rem + .25vw,1.125rem);
+  --text-lg:clamp(1.125rem,1rem + .75vw,1.5rem);
+  --text-xl:clamp(1.5rem,1.2rem + 1.25vw,2.25rem);
+  --text-2xl:clamp(2rem,1.2rem + 2.5vw,3.5rem);
+}
+[data-theme="dark"]{
+  --color-bg:#16150f;--color-surface:#1c1b15;--color-surface-2:#22211a;
+  --color-surface-offset:#1a190f;--color-border:#3a3830;--color-divider:#2c2b24;
+  --color-text:#d2d0c8;--color-text-muted:#7a7870;--color-text-faint:#56544e;
+  --color-text-inverse:#1e1c14;--color-primary:#4f9fa6;--color-primary-hover:#2d8490;
+  --color-primary-hl:#2a3838;--color-accent:#e07548;--color-accent-hl:#4a2e20;
+  --color-gold:#d4a030;--color-gold-hl:#3e3218;--color-success:#68a840;
+  --color-success-hl:#2a3c1e;--color-blue:#4c8fcf;--color-blue-hl:#1e3550;
+  --color-purple:#9a65d8;--color-purple-hl:#30204a;
+  --shadow-sm:0 1px 3px rgba(0,0,0,.25);--shadow-md:0 4px 14px rgba(0,0,0,.35);
+  --shadow-lg:0 12px 36px rgba(0,0,0,.45);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-font-smoothing:antialiased}
+body{font-family:var(--font-body);font-size:var(--text-base);color:var(--color-text);background:var(--color-bg);line-height:1.75;min-height:100dvh}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,h4{font-family:var(--font-display);text-wrap:balance;line-height:1.25}
+p,li{text-wrap:pretty;max-width:72ch}
+a,button,[role="button"]{transition:color 180ms ease,background 180ms ease,border-color 180ms ease,box-shadow 180ms ease}
+button{cursor:pointer;background:none;border:none;font:inherit;color:inherit}
+table{border-collapse:collapse;width:100%}
+::selection{background:color-mix(in oklab,var(--color-primary) 25%,transparent);color:var(--color-text)}
+:focus-visible{outline:2px solid var(--color-primary);outline-offset:3px;border-radius:var(--radius-sm)}
+
+/* ── NAV ── */
+.site-nav{
+  position:sticky;top:0;z-index:100;
+  background:var(--color-surface);
+  border-bottom:1px solid var(--color-border);
+  box-shadow:var(--shadow-sm);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 var(--space-5);height:58px;gap:var(--space-4);
+}
+.nav-logo{display:flex;align-items:center;gap:var(--space-2);text-decoration:none;flex-shrink:0}
+.nav-logo svg{color:var(--color-primary)}
+.nav-logo span{font-size:var(--text-sm);font-weight:700;color:var(--color-text)}
+.nav-links{display:flex;align-items:center;gap:0;overflow-x:auto;scrollbar-width:none;flex:1;justify-content:center}
+.nav-links a{
+  font-size:var(--text-xs);color:var(--color-text-muted);text-decoration:none;
+  padding:var(--space-2) var(--space-3);white-space:nowrap;
+  border-radius:var(--radius-sm);font-weight:500;
+}
+.nav-links a:hover{color:var(--color-primary);background:var(--color-primary-hl)}
+.theme-btn{
+  flex-shrink:0;width:36px;height:36px;border-radius:var(--radius-full);
+  display:flex;align-items:center;justify-content:center;
+  border:1px solid var(--color-border);color:var(--color-text-muted);
+}
+.theme-btn:hover{color:var(--color-primary);border-color:var(--color-primary)}
+
+/* ── HERO ── */
+.hero{
+  background:linear-gradient(160deg,var(--color-text) 0%,color-mix(in oklch,var(--color-text) 70%,var(--color-primary)) 100%);
+  color:var(--color-text-inverse);
+  padding:clamp(var(--space-12),8vw,var(--space-16)) var(--space-6);
+  text-align:center;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:repeating-linear-gradient(60deg,transparent,transparent 40px,rgba(255,255,255,.018) 40px,rgba(255,255,255,.018) 80px);
+}
+.hero-tag{font-size:var(--text-xs);letter-spacing:.2em;color:var(--color-gold);margin-bottom:var(--space-4);text-transform:uppercase;position:relative}
+.hero h1{font-size:var(--text-2xl);font-weight:700;margin-bottom:var(--space-4);position:relative;color:#fff}
+.hero h1 em{font-style:normal;color:var(--color-gold)}
+.hero-sub{font-size:var(--text-base);color:rgba(255,255,255,.65);max-width:54ch;margin:0 auto var(--space-6);position:relative}
+.hero-chips{display:flex;flex-wrap:wrap;gap:var(--space-2);justify-content:center;position:relative}
+.chip{
+  padding:var(--space-1) var(--space-3);border-radius:var(--radius-full);
+  font-size:var(--text-xs);font-weight:500;border:1px solid;
+}
+.chip-primary{border-color:var(--color-primary);color:#7ecfd4;background:rgba(1,105,111,.2)}
+.chip-gold{border-color:var(--color-gold);color:#e8c870;background:rgba(200,147,0,.2)}
+.chip-accent{border-color:var(--color-accent);color:#e8a080;background:rgba(184,76,26,.2)}
+
+/* ── MAIN LAYOUT ── */
+main{max-width:860px;margin:0 auto;padding:var(--space-10) var(--space-5) var(--space-16)}
+
+/* ── SECTION ── */
+.section{margin-bottom:var(--space-12)}
+.section-label{
+  display:flex;align-items:center;gap:var(--space-3);
+  margin-bottom:var(--space-6);padding-bottom:var(--space-4);
+  border-bottom:2px solid var(--color-border);
+}
+.section-badge{
+  width:32px;height:32px;border-radius:var(--radius-full);
+  display:flex;align-items:center;justify-content:center;
+  font-size:var(--text-xs);font-weight:900;flex-shrink:0;color:#fff;
+  background:var(--color-text);
+}
+.section-badge.primary{background:var(--color-primary)}
+.section-badge.accent{background:var(--color-accent)}
+.section-badge.gold{background:var(--color-gold)}
+.section-badge.success{background:var(--color-success)}
+.section-badge.blue{background:var(--color-blue)}
+.section-label h2{font-size:var(--text-lg);color:var(--color-text);font-weight:700}
+
+/* ── CARD ── */
+.card{
+  background:var(--color-surface);border:1px solid var(--color-border);
+  border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6);
+  margin-bottom:var(--space-4);box-shadow:var(--shadow-sm);
+}
+.card h3{font-size:var(--text-base);font-weight:700;margin-bottom:var(--space-2);color:var(--color-text);display:flex;align-items:center;gap:var(--space-2)}
+.card p,.card li{font-size:var(--text-sm);color:var(--color-text-muted);line-height:1.8}
+
+/* ── ALERT ── */
+.alert{border-radius:var(--radius-lg);padding:var(--space-4) var(--space-5);margin-bottom:var(--space-4);border-left:4px solid;font-size:var(--text-sm)}
+.alert strong{display:block;font-size:var(--text-sm);font-weight:700;margin-bottom:var(--space-1)}
+.alert-primary{background:var(--color-primary-hl);border-color:var(--color-primary);color:color-mix(in oklab,var(--color-primary) 80%,var(--color-text))}
+.alert-accent{background:var(--color-accent-hl);border-color:var(--color-accent);color:color-mix(in oklab,var(--color-accent) 80%,var(--color-text))}
+.alert-gold{background:var(--color-gold-hl);border-color:var(--color-gold);color:color-mix(in oklab,var(--color-gold) 80%,var(--color-text))}
+.alert-success{background:var(--color-success-hl);border-color:var(--color-success);color:color-mix(in oklab,var(--color-success) 80%,var(--color-text))}
+
+/* ── GRID ── */
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-4);margin-bottom:var(--space-4)}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:var(--space-4);margin-bottom:var(--space-4)}
+
+/* ── STAT ── */
+.stat{
+  background:var(--color-surface);border:1px solid var(--color-border);
+  border-radius:var(--radius-lg);padding:var(--space-5);text-align:center;
+  box-shadow:var(--shadow-sm);
+}
+.stat-val{font-size:var(--text-xl);font-weight:900;line-height:1;margin-bottom:var(--space-1)}
+.stat-desc{font-size:var(--text-xs);color:var(--color-text-muted);line-height:1.5}
+.stat.primary .stat-val{color:var(--color-primary)}
+.stat.accent .stat-val{color:var(--color-accent)}
+.stat.gold .stat-val{color:var(--color-gold)}
+.stat.success .stat-val{color:var(--color-success)}
+.stat.blue .stat-val{color:var(--color-blue)}
+
+/* ── TABLE ── */
+.tbl-wrap{overflow-x:auto;margin:var(--space-3) 0}
+.tbl{width:100%;font-size:var(--text-xs);border:1px solid var(--color-border);border-radius:var(--radius-md);overflow:hidden}
+.tbl thead th{background:var(--color-text);color:var(--color-text-inverse);padding:var(--space-3) var(--space-4);text-align:left;font-weight:700;white-space:nowrap}
+.tbl tbody td{padding:var(--space-3) var(--space-4);border-bottom:1px solid var(--color-divider);vertical-align:top;color:var(--color-text);line-height:1.6}
+.tbl tbody tr:last-child td{border-bottom:none}
+.tbl tbody tr:nth-child(even){background:var(--color-surface-offset)}
+.tbl .hl{background:var(--color-primary-hl)!important;font-weight:700;color:var(--color-primary)}
+.tag{display:inline-block;padding:2px 8px;border-radius:var(--radius-full);font-size:.7rem;font-weight:700;white-space:nowrap}
+.tag-g{background:var(--color-success-hl);color:var(--color-success)}
+.tag-r{background:var(--color-accent-hl);color:var(--color-accent)}
+.tag-y{background:var(--color-gold-hl);color:var(--color-gold)}
+.tag-b{background:var(--color-blue-hl);color:var(--color-blue)}
+
+/* ── TIMELINE ── */
+.timeline{position:relative;padding-left:var(--space-8)}
+.timeline::before{content:'';position:absolute;left:12px;top:0;bottom:0;width:2px;background:var(--color-border)}
+.tl-item{position:relative;margin-bottom:var(--space-6)}
+.tl-dot{
+  position:absolute;left:-26px;top:4px;
+  width:16px;height:16px;border-radius:50%;
+  background:var(--color-surface);
+  border:3px solid var(--color-primary);
+  box-shadow:0 0 0 3px var(--color-bg);
+}
+.tl-dot.accent{border-color:var(--color-accent)}
+.tl-dot.gold{border-color:var(--color-gold)}
+.tl-dot.success{border-color:var(--color-success)}
+.tl-year{font-size:var(--text-xs);font-weight:700;color:var(--color-primary);letter-spacing:.05em;margin-bottom:var(--space-1)}
+.tl-year.accent{color:var(--color-accent)}
+.tl-year.gold{color:var(--color-gold)}
+.tl-year.success{color:var(--color-success)}
+.tl-title{font-size:var(--text-base);font-weight:700;margin-bottom:var(--space-2);color:var(--color-text)}
+.tl-body{font-size:var(--text-sm);color:var(--color-text-muted);line-height:1.8}
+
+/* ── ACTION CARD ── */
+.action{
+  background:var(--color-surface);border:1px solid var(--color-border);
+  border-radius:var(--radius-lg);padding:var(--space-5) var(--space-6);
+  margin-bottom:var(--space-4);box-shadow:var(--shadow-sm);
+  display:grid;grid-template-columns:auto 1fr;gap:var(--space-4);align-items:start;
+}
+.action-icon{
+  width:44px;height:44px;border-radius:var(--radius-md);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;flex-shrink:0;
+}
+.action-icon.p{background:var(--color-primary-hl)}
+.action-icon.a{background:var(--color-accent-hl)}
+.action-icon.g{background:var(--color-gold-hl)}
+.action-icon.s{background:var(--color-success-hl)}
+.action-icon.b{background:var(--color-blue-hl)}
+.action-content h3{font-size:var(--text-base);font-weight:700;margin-bottom:var(--space-2);color:var(--color-text)}
+.action-content p{font-size:var(--text-sm);color:var(--color-text-muted);line-height:1.8}
+.action-tag{display:inline-block;font-size:var(--text-xs);font-weight:700;padding:2px 10px;border-radius:var(--radius-full);margin-bottom:var(--space-2)}
+.action-tag.p{background:var(--color-primary-hl);color:var(--color-primary)}
+.action-tag.a{background:var(--color-accent-hl);color:var(--color-accent)}
+.action-tag.g{background:var(--color-gold-hl);color:var(--color-gold)}
+.action-tag.s{background:var(--color-success-hl);color:var(--color-success)}
+.action-tag.b{background:var(--color-blue-hl);color:var(--color-blue)}
+
+/* ── BLOCK QUOTE ── */
+blockquote{
+  border-left:3px solid var(--color-gold);padding:var(--space-4) var(--space-5);
+  background:var(--color-gold-hl);border-radius:0 var(--radius-md) var(--radius-md) 0;
+  margin:var(--space-4) 0;font-size:var(--text-sm);color:var(--color-text);
+  line-height:1.85;font-style:italic;
+}
+blockquote cite{display:block;margin-top:var(--space-2);font-style:normal;font-size:var(--text-xs);color:var(--color-text-muted);font-weight:500}
+
+/* ── CTA ── */
+.cta-block{
+  background:linear-gradient(140deg,var(--color-text) 0%,color-mix(in oklch,var(--color-text) 60%,var(--color-primary)) 100%);
+  color:#fff;border-radius:var(--radius-xl);padding:var(--space-10) var(--space-8);
+  text-align:center;margin-top:var(--space-8);
+}
+.cta-block h2{font-size:var(--text-xl);color:#fff;margin-bottom:var(--space-4)}
+.cta-block p{color:rgba(255,255,255,.65);font-size:var(--text-sm);max-width:50ch;margin:0 auto var(--space-6)}
+.cta-tag{font-size:var(--text-xs);letter-spacing:.2em;color:var(--color-gold);text-transform:uppercase;margin-bottom:var(--space-3);display:block}
+.cta-quote{font-size:var(--text-lg);font-family:var(--font-display);color:var(--color-gold);margin-bottom:var(--space-4)}
+
+/* ── DIVIDER ── */
+.divider{display:flex;align-items:center;gap:var(--space-3);margin:var(--space-8) 0;font-size:var(--text-xs);color:var(--color-text-faint);letter-spacing:.1em}
+.divider::before,.divider::after{content:'';flex:1;height:1px;background:var(--color-divider)}
+
+/* ── PROG BAR ── */
+.prog-row{margin-bottom:var(--space-3)}
+.prog-label{display:flex;justify-content:space-between;font-size:var(--text-xs);margin-bottom:var(--space-1);color:var(--color-text-muted)}
+.prog-track{height:6px;background:var(--color-surface-offset);border-radius:var(--radius-full);overflow:hidden}
+.prog-fill{height:100%;border-radius:var(--radius-full);transition:width .8s ease}
+
+/* ── FOOTER ── */
+footer{background:var(--color-text);color:rgba(255,255,255,.4);padding:var(--space-8);text-align:center;font-size:var(--text-xs);line-height:2}
+footer strong{color:rgba(255,255,255,.7)}
+
+@media(max-width:600px){
+  .hero{padding:var(--space-10) var(--space-4)}
+  main{padding:var(--space-6) var(--space-4) var(--space-12)}
+  .nav-links{display:none}
+  .action{grid-template-columns:1fr}
+  .action-icon{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="site-nav">
+  <a class="nav-logo" href="#">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+    </svg>
+    <span>25歳のサバイバルガイド</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#tax">税金</a>
+    <a href="#pension">年金</a>
+    <a href="#population">人口減少</a>
+    <a href="#jobs">将来の仕事</a>
+    <a href="#prep">備え</a>
+    <a href="#nisa">NISA</a>
+  </nav>
+  <button class="theme-btn" data-theme-toggle aria-label="ダークモードに切り替え">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+  </button>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <p class="hero-tag">SURVIVAL GUIDE 2026 ── 25歳のための完全版</p>
+  <h1>混沌の世界で<em>25歳</em>が<br>背負う現実と、生き残る道</h1>
+  <p class="hero-sub">税金・年金・人口減少・AI時代──知らないと損する7つの真実と、「戦わずして勝てる日本」を担うロードマップ</p>
+  <div class="hero-chips">
+    <span class="chip chip-primary">所得税・社会保険料</span>
+    <span class="chip chip-gold">年金2050年問題</span>
+    <span class="chip chip-accent">2030年人口減少</span>
+    <span class="chip chip-primary">AI時代の生き残り職種</span>
+    <span class="chip chip-gold">NISAの正しい使い方</span>
+  </div>
+</header>
+
+<main>
+
+<!-- ══════════════ SECTION 1: 税金 ══════════════ -->
+<section class="section" id="tax">
+  <div class="section-label">
+    <div class="section-badge primary">1</div>
+    <h2>あなたが納める税金──種類・使われ方・手取りへの影響</h2>
+  </div>
+
+  <div class="alert alert-accent">
+    <strong>⚠️ 25歳が知るべき現実：給与の約3割が自動で消える</strong>
+    月給25万円の会社員なら、手取りは実質19〜20万円台。差額5〜6万円は税金と社会保険料として自動的に引かれている。中身を知らないのは「ゲームのルールを知らずに戦うようなもの」だ。
+  </div>
+
+  <div class="grid-3">
+    <div class="stat primary">
+      <div class="stat-val">約15〜20%</div>
+      <div class="stat-desc">所得税＋住民税<br>（年収300〜400万円帯）</div>
+    </div>
+    <div class="stat accent">
+      <div class="stat-val">約14.6%</div>
+      <div class="stat-desc">社会保険料（健保＋年金）<br>労使折半のため本人負担分</div>
+    </div>
+    <div class="stat gold">
+      <div class="stat-val">約28〜32%</div>
+      <div class="stat-desc">手取りが失われる<br>税＋社保の合計</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>📋 主な税金の種類と使われ方</h3>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>税・保険料</th><th>税率の目安</th><th>何に使われるか</th><th>25歳への影響</th></tr></thead>
+        <tbody>
+          <tr><td><strong>所得税</strong></td><td>5〜45%（累進）</td><td>国の一般財源（社会保障・教育・防衛など）</td><td><span class="tag tag-y">収入増→税率も上昇</span></td></tr>
+          <tr><td><strong>住民税</strong></td><td>一律約10%</td><td>都道府県・市区町村の行政サービス</td><td><span class="tag tag-y">前年収入に基づき翌年課税</span></td></tr>
+          <tr><td><strong>消費税</strong></td><td>10%（軽減8%）</td><td>社会保障（年金・医療・介護）に充当</td><td><span class="tag tag-r">物価高でさらに負担増</span></td></tr>
+          <tr><td><strong>厚生年金保険料</strong></td><td>18.3%（労使折半）</td><td>現役世代が高齢者を支える仕送り制度</td><td><span class="tag tag-r">将来の受給額は不透明</span></td></tr>
+          <tr><td><strong>健康保険料</strong></td><td>約10〜11%（折半）</td><td>医療費の大部分をカバー</td><td><span class="tag tag-g">今すぐ恩恵あり（窓口3割負担）</span></td></tr>
+          <tr><td><strong>雇用保険料</strong></td><td>約0.6%</td><td>失業給付・育児休業給付</td><td><span class="tag tag-g">離職・育休時に給付あり</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="alert alert-primary">
+    <strong>💡 2026年度税制改正の重要ポイント（あなたへの恩恵）</strong>
+    基礎控除が58万円→62万円に引き上げ。給与所得控除の最低保障額も65万円→74万円に拡大（2026・2027年特例）。年収の壁も160万円→178万円に引き上げられ、手取りが若干改善する方向。暗号資産の税率も一律20%に整理予定。
+  </div>
+
+  <div class="card">
+    <h3>🔍 節税で手取りを増やす3つの仕組み</h3>
+    <div class="grid-2" style="margin-top:var(--space-3)">
+      <div style="background:var(--color-surface-offset);border-radius:var(--radius-md);padding:var(--space-4)">
+        <div style="font-size:var(--text-sm);font-weight:700;margin-bottom:var(--space-2);color:var(--color-primary)">iDeCo（個人型確定拠出年金）</div>
+        <ul style="list-style:none;font-size:var(--text-xs);color:var(--color-text-muted);line-height:2">
+          <li>▸ 掛け金が全額所得控除→年収500万円で年約6万円節税</li>
+          <li>▸ 運用益が非課税</li>
+          <li>▸ 受取時にも退職所得控除が使える</li>
+        </ul>
+      </div>
+      <div style="background:var(--color-surface-offset);border-radius:var(--radius-md);padding:var(--space-4)">
+        <div style="font-size:var(--text-sm);font-weight:700;margin-bottom:var(--space-2);color:var(--color-primary)">ふるさと納税</div>
+        <ul style="list-style:none;font-size:var(--text-xs);color:var(--color-text-muted);line-height:2">
+          <li>▸ 実質2,000円で地方特産品がもらえる</li>
+          <li>▸ 控除上限は年収300万円で約2.8万円、400万円で約4.2万円</li>
+          <li>▸ ワンストップ特例で確定申告不要</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider">◆ ◆ ◆</div>
+
+<!-- ══════════════ SECTION 2: 年金 ══════════════ -->
+<section class="section" id="pension">
+  <div class="section-label">
+    <div class="section-badge accent">2</div>
+    <h2>年金問題──25歳が将来もらえる額と、備え方</h2>
+  </div>
+
+  <div class="alert alert-accent">
+    <strong>🚨 25歳が65歳になる2066年──年金の現実</strong>
+    厚生労働省の財政検証（最新版）では、現役世代の手取り収入に対する年金額の割合（所得代替率）が現在の61%から将来的に50〜57%程度まで低下する見込み。手取り月30万円の人が将来もらえる年金の目安は月15〜17万円前後とされている。
+  </div>
+
+  <div class="grid-3">
+    <div class="stat accent">
+      <div class="stat-val">50〜57%</div>
+      <div class="stat-desc">将来の所得代替率<br>（現在は61%）</div>
+    </div>
+    <div class="stat gold">
+      <div class="stat-val">15〜17万円</div>
+      <div class="stat-desc">手取り30万円の人が<br>将来もらえる目安月額</div>
+    </div>
+    <div class="stat blue">
+      <div class="stat-val">2.0人</div>
+      <div class="stat-desc">2050年頃の現役世代<br>高齢者1人を支える人数</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>📊 年金制度の構造と問題の根本</h3>
+    <p style="margin-bottom:var(--space-3)">日本の公的年金は「賦課方式」──今の現役が払う保険料が、今の高齢者に渡る「仕送り型」の構造。少子化で現役が減り、高齢者が増えるほど制度が持続困難になる。</p>
+    <div class="prog-row"><div class="prog-label"><span>1990年：現役世代5.1人で高齢者1人を支える</span><span>十分に機能</span></div><div class="prog-track"><div class="prog-fill" style="width:90%;background:var(--color-success)"></div></div></div>
+    <div class="prog-row"><div class="prog-label"><span>2024年：現役世代2.4人で高齢者1人を支える</span><span>負担増大</span></div><div class="prog-track"><div class="prog-fill" style="width:55%;background:var(--color-gold)"></div></div></div>
+    <div class="prog-row"><div class="prog-label"><span>2050年（あなたが50代）：2.0人→負担はさらに拡大</span><span>深刻</span></div><div class="prog-track"><div class="prog-fill" style="width:30%;background:var(--color-accent)"></div></div></div>
+    <p style="margin-top:var(--space-3);font-size:var(--text-xs);color:var(--color-text-muted)">※ マクロ経済スライドにより給付水準調整が続くが、高成長シナリオでは2037年頃に調整終了、低成長では2057年まで続く可能性。</p>
+  </div>
+
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>年金の種類</th><th>加入対象</th><th>月の保険料目安</th><th>将来の月給付目安</th></tr></thead>
+      <tbody>
+        <tr><td><strong>国民年金（1階部分）</strong></td><td>全国民（強制）</td><td>約17,510円（2026年度）</td><td>40年加入で約6.8万円</td></tr>
+        <tr><td><strong>厚生年金（2階部分）</strong></td><td>会社員・公務員</td><td>収入の9.15%（労使折半）</td><td>収入・加入年数により8〜12万円追加</td></tr>
+        <tr class="hl"><td><strong>iDeCo（3階・自助努力）</strong></td><td>自分で加入（任意）</td><td>月2,300〜23,000円</td><td>運用次第（節税効果が大きい）</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="alert alert-gold">
+    <strong>💡 結論：「年金に期待しない設計」が25歳の正解</strong>
+    年金は「ゼロにはならないが、老後の全額は賄えない」と割り切る。公的年金＋iDeCo＋NISA＋資産形成の「4本柱」で老後を設計するのが現実的な戦略。特にiDeCoは節税効果が絶大なため、25歳から小額でも始めると有利。
+  </div>
+</section>
+
+<div class="divider">◆ ◆ ◆</div>
+
+<!-- ══════════════ SECTION 3: 人口減少 ══════════════ -->
+<section class="section" id="population">
+  <div class="section-label">
+    <div class="section-badge gold">3</div>
+    <h2>人口減少が仕事と生活にどう影響するか</h2>
+  </div>
+
+  <div class="alert alert-gold">
+    <strong>📉 2030年問題：あなたが29歳の時に日本は激変する</strong>
+    2030年までに生産年齢人口が940万人減少する。高齢化率が30%を超え、労働力不足が644万人規模に達する。これは「危機」でもあり、若い人材が極めて希少になるという「チャンス」でもある。
+  </div>
+
+  <div class="grid-3">
+    <div class="stat accent">
+      <div class="stat-val">▲940万人</div>
+      <div class="stat-desc">2030年までの<br>生産年齢人口の減少</div>
+    </div>
+    <div class="stat gold">
+      <div class="stat-val">644万人</div>
+      <div class="stat-desc">2030年の<br>構造的な人手不足規模</div>
+    </div>
+    <div class="stat success">
+      <div class="stat-val">33%超</div>
+      <div class="stat-desc">2030年の<br>高齢化率（65歳以上）</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🔄 人口減少が生活・仕事に与える5つの変化</h3>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>変化</th><th>内容</th><th>若者にとっての意味</th></tr></thead>
+        <tbody>
+          <tr><td><strong>🏠 住宅・不動産</strong></td><td>地方を中心に空き家が急増。都市部は需要が集中して高止まり</td><td><span class="tag tag-g">都市部の賃貸需要は当面安定</span></td></tr>
+          <tr><td><strong>💼 採用競争の逆転</strong></td><td>労働力不足で「企業が人を選ぶ」から「人が会社を選ぶ」市場へ</td><td><span class="tag tag-g">転職・賃上げ交渉が有利に</span></td></tr>
+          <tr><td><strong>💰 社会保険料の増大</strong></td><td>高齢者が増えるほど現役の保険料負担が増える</td><td><span class="tag tag-r">手取りがさらに減少するリスク</span></td></tr>
+          <tr><td><strong>📦 サービス業の変容</strong></td><td>人手不足でコンビニ・飲食・物流が無人化・AI化を加速</td><td><span class="tag tag-y">ルーティン職は激変。新職が生まれる</span></td></tr>
+          <tr><td><strong>🏥 医療・介護の拡大</strong></td><td>高齢者増加で医療・介護市場は確実に成長</td><td><span class="tag tag-g">医療・介護系スキルは希少価値が上がる</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<div class="divider">◆ ◆ ◆</div>
+
+<!-- ══════════════ SECTION 4: 将来の仕事 ══════════════ -->
+<section class="section" id="jobs">
+  <div class="section-label">
+    <div class="section-badge success">4</div>
+    <h2>世の中から望まれる仕事──残る職種・消える職種</h2>
+  </div>
+
+  <blockquote>
+    「2030年以降、仕事がなくなるのではなく、仕事が大変革する。『AIに置き換えられない仕事を探す』ではなく、『AIを最高のパートナーにして、自分にしかできない価値を最大化する』人が圧倒的に強い。」
+    <cite>世界経済フォーラム「The Future of Jobs Report 2025」を基に</cite>
+  </blockquote>
+
+  <div class="card">
+    <h3>💡 2030〜2040年に「価値が高まる職種」</h3>
+    <div class="grid-2" style="margin-top:var(--space-3)">
+      <div>
+        <div style="font-size:var(--text-xs);font-weight:700;color:var(--color-success);margin-bottom:var(--space-2);letter-spacing:.05em">🤖 AI×テクノロジー系</div>
+        <ul style="list-style:none;font-size:var(--text-xs);color:var(--color-text-muted);line-height:2.2">
+          <li>▸ AIエージェントオーケストレーター（複数AIを指揮）</li>
+          <li>▸ データサイエンティスト・MLエンジニア</li>
+          <li>▸ サイバーセキュリティ専門家</li>
+          <li>▸ ロボット保守・現場導入スペシャリスト</li>
+          <li>▸ AIガバナンス・倫理専門家</li>
+        </ul>
+      </div>
+      <div>
+        <div style="font-size:var(--text-xs);font-weight:700;color:var(--color-primary);margin-bottom:var(--space-2);letter-spacing:.05em">⚡ GX・エネルギー系</div>
+        <ul style="list-style:none;font-size:var(--text-xs);color:var(--color-text-muted);line-height:2.2">
+          <li>▸ 再生可能エネルギーエンジニア</li>
+          <li>▸ カーボンニュートラルコンサルタント</li>
+          <li>▸ 水素・アンモニアサプライチェーン設計者</li>
+          <li>▸ 循環経済デザイナー</li>
+          <li>▸ GXプロジェクトマネージャー</li>
+        </ul>
+      </div>
+      <div>
+        <div style="font-size:var(--text-xs);font-weight:700;color:var(--color-accent);margin-bottom:var(--space-2);letter-spacing:.05em">🏥 医療・ケア系（人手不足確定）</div>
+        <ul style="list-style:none;font-size:var(--text-xs);color:var(--color-text-muted);line-height:2.2">
+          <li>▸ 介護士・ケアワーカー（AIとの協働型）</li>
+          <li>▸ 看護師・特定行為看護師</li>
+          <li>▸ 精神科医・心理カウンセラー</li>
+          <li>▸ 医療AIオペレーター</li>
+        </ul>
+      </div>
+      <div>
+        <div style="font-size:var(--text-xs);font-weight:700;color:var(--color-gold);margin-bottom:var(--space-2);letter-spacing:.05em">🤝 人間力系（AIが苦手な領域）</div>
+        <ul style="list-style:none;font-size:var(--text-xs);color:var(--color-text-muted);line-height:2.2">
+          <li>▸ 高額商材の交渉・営業（信頼関係が鍵）</li>
+          <li>▸ 組織変革・リーダーシップコンサルタント</li>
+          <li>▸ 教師（特別支援・高等教育）</li>
+          <li>▸ クリエイター（AI×人間の協働作品）</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>⚠️ 注意：減少・自動化が進む職種</h3>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>職種</th><th>自動化リスク</th><th>備考</th></tr></thead>
+        <tbody>
+          <tr><td>データ入力・単純事務</td><td><span class="tag tag-r">非常に高い</span></td><td>AIエージェントが代替</td></tr>
+          <tr><td>コールセンター（一次対応）</td><td><span class="tag tag-r">非常に高い</span></td><td>生成AIが24時間対応</td></tr>
+          <tr><td>基本的な経理・請求書処理</td><td><span class="tag tag-r">高い</span></td><td>自動化ツールが普及済み</td></tr>
+          <tr><td>ルーティン翻訳・ライティング</td><td><span class="tag tag-r">高い</span></td><td>AIの精度が人間レベルに</td></tr>
+          <tr><td>レジ・単純接客</td><td><span class="tag tag-y">中程度</span></td><td>セルフ化は進むが完全代替は時間がかかる</td></tr>
+          <tr><td>長距離トラック運転手</td><td><span class="tag tag-y">中程度</span></td><td>自動運転は進むが規制・インフラ整備に時間</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<div class="divider">◆ ◆ ◆</div>
+
+<!-- ══════════════ SECTION 5: 備え ══════════════ -->
+<section class="section" id="prep">
+  <div class="section-label">
+    <div class="section-badge blue">5</div>
+    <h2>「波に飲まれない」25歳がすべき準備</h2>
+  </div>
+
+  <div class="alert alert-primary">
+    <strong>🎯 基本哲学：「スキル資産」×「経験資産」×「最低限の金融資産」の3本柱</strong>
+    人口減少・AI・インフレ・社会保障縮小という4つの波が同時に来る時代。「どれか一つに全賭け」は危険。人的資本（スキル・経験）で収入を増やしながら、インフレから守る最低限の金融資産を持つ。これが「波に飲まれない」設計。
+  </div>
+
+  <div class="action">
+    <div class="action-icon p">🌍</div>
+    <div class="action-content">
+      <span class="action-tag p">今すぐ〜5年</span>
+      <h3>外に出て、世界で自分の「市場価値」を測る</h3>
+      <p>人口減少で日本国内の競争が変わる中、「グローバルで通用するかどうか」が希少性を決める。語学・海外経験・異文化のビジネス感覚は、国内だけで過ごした同世代に対して圧倒的な優位性になる。旅行ではなく「学習として」行くことがポイント。</p>
+    </div>
+  </div>
+
+  <div class="action">
+    <div class="action-icon s">🤖</div>
+    <div class="action-content">
+      <span class="action-tag s">今すぐ〜3年</span>
+      <h3>AIを「使いこなす力」を業種問わず習得する</h3>
+      <p>WEF「未来の仕事報告書2025」が示す2030年に最重要なスキルの1位は「創造的思考＋AI活用リテラシー」。AIそのものを作る必要はない。どんな業種でも「AIと協働して、一人で5人分の成果を出せる人」が2030年代の最高値人材になる。</p>
+    </div>
+  </div>
+
+  <div class="action">
+    <div class="action-icon g">⚡</div>
+    <div class="action-content">
+      <span class="action-tag g">3〜10年</span>
+      <h3>「エネルギー×産業×AI」の交差点に立つ</h3>
+      <p>日本のGXロードマップが本格化する2028〜2035年には、水素・再エネ・カーボンクレジットをビジネスとして動かせる人材が極度に不足する。純粋な技術者でなくていい。「エネルギー産業の文脈でビジネスを回せる人」になることが最大のキャリア戦略。</p>
+    </div>
+  </div>
+
+  <div class="action">
+    <div class="action-icon b">👥</div>
+    <div class="action-content">
+      <span class="action-tag b">今すぐ〜生涯</span>
+      <h3>「遊びの縁」から本物の人脈を育てる</h3>
+      <p>人口が減る時代、「誰を知っているか」は「何を知っているか」と同等以上に価値を持つ。SNSのフォロワーは人脈ではない。旅・趣味・ボランティア・飲みの席──損得なしに感情を共有した人だけが、30代以降の転換点でキャリアを開く。遊びにお金を惜しむな。</p>
+    </div>
+  </div>
+
+  <div class="action">
+    <div class="action-icon a">🏥</div>
+    <div class="action-content">
+      <span class="action-tag a">5〜15年</span>
+      <h3>医療・介護・ケア産業の「マネジメント側」を狙う</h3>
+      <p>高齢化で医療・介護市場は確実に拡大するが、現場の肉体労働だけでなく「AI×医療の業務設計」「介護施設のDX化」「ヘルスケアデータ活用」など、テクノロジーと掛け合わせたポジションは今から準備すれば競合が少ない。</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider">◆ ◆ ◆</div>
+
+<!-- ══════════════ SECTION 6: NISA ══════════════ -->
+<section class="section" id="nisa">
+  <div class="section-label">
+    <div class="section-badge primary">6</div>
+    <h2>月1万円NISAの正しい位置づけ──「脇役」として完璧に使う</h2>
+  </div>
+
+  <div class="alert alert-primary">
+    <strong>📌 NISAは主役ではない──「インフレから現金を守る最低限の盾」</strong>
+    「大きく増やすため」にNISAを始めるのは間違い。インフレ年2〜3%が続く今の日本では、現金のまま持つだけで毎年実質的に目減りする。月1万円のNISAは「生活を変えずに、目減りだけ防ぐ」ための最低コストの保険である。
+  </div>
+
+  <div class="card">
+    <h3>📊 25歳・月1万円積立シミュレーション（年利5%・全世界インデックス想定）</h3>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>年齢</th><th>積立年数</th><th>投資元本</th><th>運用後の資産額</th><th>増加分（NISA非課税）</th></tr></thead>
+        <tbody>
+          <tr><td>35歳</td><td>10年</td><td>120万円</td><td>約155万円</td><td>+35万円</td></tr>
+          <tr><td>45歳</td><td>20年</td><td>240万円</td><td>約411万円</td><td>+171万円</td></tr>
+          <tr><td>55歳</td><td>30年</td><td>360万円</td><td>約832万円</td><td>+472万円</td></tr>
+          <tr class="hl"><td><strong>65歳</strong></td><td><strong>40年</strong></td><td><strong>480万円</strong></td><td><strong>約1,514万円</strong></td><td><strong>+1,034万円（税ゼロ）</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:var(--text-xs);color:var(--color-text-muted);margin-top:var(--space-2)">※ 年利5%は全世界株インデックスの過去平均に近い数値。将来の保証なし。通常20%課税される利益がNISA口座では非課税。</p>
+  </div>
+
+  <div class="card">
+    <h3>⚖️ 月の余剰資金の理想的な使い方（3本柱）</h3>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>用途</th><th>優先順位</th><th>配分の考え方</th><th>理由</th></tr></thead>
+        <tbody>
+          <tr><td><strong>経験・スキル・旅・人脈</strong></td><td><span class="tag tag-g">最優先</span></td><td>余裕資金の50〜70%</td><td>将来の年収を上げる「人的資本」への投資がリターン最大</td></tr>
+          <tr><td><strong>生活防衛資金の確保</strong></td><td><span class="tag tag-y">次に優先</span></td><td>生活費3〜6ヶ月分を現金で確保</td><td>これなしに投資するのは砂上の楼閣</td></tr>
+          <tr class="hl"><td><strong>NISA積立（月1万円から）</strong></td><td><span class="tag tag-b">上記を満たした上で</span></td><td>月1万円を全世界インデックスで積立</td><td>インフレ対策・複利の習慣化・将来の増額余地</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h3>✅ やること</h3>
+      <ul style="list-style:none;padding:0">
+        <li style="padding:var(--space-2) 0;border-bottom:1px solid var(--color-divider);font-size:var(--text-xs);color:var(--color-text-muted)">💹 全世界株インデックスをNISAで積立（シンプルに）</li>
+        <li style="padding:var(--space-2) 0;border-bottom:1px solid var(--color-divider);font-size:var(--text-xs);color:var(--color-text-muted)">🔄 ほったらかして20〜40年続ける</li>
+        <li style="padding:var(--space-2) 0;border-bottom:1px solid var(--color-divider);font-size:var(--text-xs);color:var(--color-text-muted)">📈 年収が上がったら積立額を増やす</li>
+        <li style="padding:var(--space-2) 0;font-size:var(--text-xs);color:var(--color-text-muted)">💡 iDeCoも併用して節税効果を最大化</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>❌ やってはいけないこと</h3>
+      <ul style="list-style:none;padding:0">
+        <li style="padding:var(--space-2) 0;border-bottom:1px solid var(--color-divider);font-size:var(--text-xs);color:var(--color-text-muted)">🚫 経験・旅・人脈への支出を削ってまで増額しない</li>
+        <li style="padding:var(--space-2) 0;border-bottom:1px solid var(--color-divider);font-size:var(--text-xs);color:var(--color-text-muted)">🚫 SNSに流されてレバレッジ・個別株・仮想通貨に全振りしない</li>
+        <li style="padding:var(--space-2) 0;border-bottom:1px solid var(--color-divider);font-size:var(--text-xs);color:var(--color-text-muted)">🚫 下落時に狼狽売りしない（下落こそ安く買えるチャンス）</li>
+        <li style="padding:var(--space-2) 0;font-size:var(--text-xs);color:var(--color-text-muted)">🚫 生活防衛資金なしに投資しない</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-block">
+  <span class="cta-tag">FINAL MESSAGE</span>
+  <div class="cta-quote">「焦るな。ただし、止まるな。」</div>
+  <h2>25歳の武器は「時間」と「経験」</h2>
+  <p>税金・年金・人口減少・AI──どれも「知っていれば怖くない」問題だ。日本の未来は暗い面もあるが、水素・AI・GXが本格化する2035〜2050年に50代を迎える今の25歳は、変革の「果実を受け取る世代」でもある。</p>
+  <p style="margin-top:var(--space-4)">まず自分に投資せよ。経験を積め。人脈を作れ。<br>そして月1万円だけ、インフレから現金を守れ。</p>
+</div>
+
+</main>
+
+<footer>
+  <strong>情報源</strong><br>
+  財務省・厚生労働省・経済産業省 各公表資料、野村證券、第一生命経済研究所、WEF「The Future of Jobs Report 2025」、日経ビジネス、ジェトロ 他<br><br>
+  本資料は2026年5月時点の情報をもとに作成。税制・社会保障制度は変更される場合があります。最終的な判断はご自身でご確認ください。
+</footer>
+
+<script>
+(function(){
+  var t=document.querySelector('[data-theme-toggle]');
+  var r=document.documentElement;
+  var d=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+  r.setAttribute('data-theme',d);
+  if(t){
+    var moonSvg='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    var sunSvg='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>';
+    t.innerHTML=d==='dark'?sunSvg:moonSvg;
+    t.addEventListener('click',function(){
+      d=d==='dark'?'light':'dark';
+      r.setAttribute('data-theme',d);
+      t.innerHTML=d==='dark'?sunSvg:moonSvg;
+      t.setAttribute('aria-label','Switch to '+(d==='dark'?'light':'dark')+' mode');
+    });
+  }
+
+  // Animate progress bars on scroll
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        var fills=e.target.querySelectorAll('.prog-fill');
+        fills.forEach(function(f){var w=f.style.width;f.style.width='0';setTimeout(function(){f.style.width=w;},100);});
+      }
+    });
+  },{threshold:.3});
+  document.querySelectorAll('.card').forEach(function(c){observer.observe(c);});
+})();
+</script>
+</body>
+</html>
